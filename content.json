@@ -1,0 +1,69 @@
+{
+  "business_name": "Anaheim Reliable Plumbers",
+  "tagline": "We are available for plumbing solutions",
+  "phone": "(657) 529-7667",
+  "email": "info@anaheimreliableplumbers.com",
+  "address": "1000 E La Palma Ave #25, Anaheim, CA 92805",
+  "hours": "Monday–Friday: 8am–5pm (24/7 Emergency Services Available)",
+  "license": "CSLB# 1002565",
+  "years_in_business": "14+",
+  "services": [
+    "Plumbing Services",
+    "Drain Cleaning",
+    "Sewer Repairs",
+    "Water Heater Repair",
+    "Water Heater Service",
+    "Water Heater Replacement",
+    "Commercial Plumbing",
+    "Hydro Jetting",
+    "Trenchless Pipe Lining",
+    "Trenchless Pipe Bursting",
+    "Sewer Camera Inspections",
+    "Water Damage Restoration"
+  ],
+  "key_features": [
+    "24-Hours Emergency Services",
+    "Uniformed, Licensed Plumbers",
+    "No Travel Charges",
+    "Licensed and Insured",
+    "Free Estimates",
+    "IICRC-Certified (Water Damage)"
+  ],
+  "about_text": "Anaheim Reliable Plumbers serves Anaheim and Orange County with quality craftsmanship, professional staff, competitive pricing, and comprehensive warranties on all work performed. 14+ years of residential and commercial plumbing experience.",
+  "testimonials": [],
+  "team_members": [],
+  "social_links": {
+    "twitter": "https://twitter.com",
+    "facebook": "https://www.facebook.com/",
+    "yelp": "https://www.yelp.com/"
+  },
+  "brand_colors": {
+    "primary": "#1a3a5c",
+    "secondary": "#e67e22",
+    "accent": "#2980b9"
+  },
+  "images_downloaded": [
+    "assets/images/logo2.png",
+    "assets/images/logo.png",
+    "assets/images/plumber-near-me.png",
+    "assets/images/banner2.png",
+    "assets/images/welcome-1.jpg",
+    "assets/images/service9.jpg",
+    "assets/images/service8.jpg",
+    "assets/images/service6.jpg",
+    "assets/images/sewer-repair-services.png",
+    "assets/images/service2.jpg",
+    "assets/images/service1.jpg",
+    "assets/images/gallery6.jpg",
+    "assets/images/gallery5.jpg",
+    "assets/images/gallery4.jpg",
+    "assets/images/gallery3.jpg",
+    "assets/images/gallery2.jpg",
+    "assets/images/gallery1-3.jpg",
+    "assets/images/anaheim-plumbing.jpg",
+    "assets/images/plumbers.png",
+    "assets/images/slider1-193ff.jpg",
+    "assets/images/bg1-1.jpg",
+    "assets/images/bg6.jpg"
+  ]
+}
